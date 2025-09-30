@@ -1,4 +1,7 @@
 ![https://retosdeprogramacion.com](./Images/header.jpg)
+01051245 Alejandro Soto Treviño 70
+
+
 
 # Roadmap retos de programación 2024
 
